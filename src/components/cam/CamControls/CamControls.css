@@ -8,6 +8,11 @@
   @apply flex;
 }
 
+/* Pulls the < and > faces 1px in from each side, so they sit 2px closer together. */
+.cam-controls__nav .cam-button {
+  @apply -mx-px;
+}
+
 /* A 44px tap target wrapping a shorter visible face. */
 .cam-button {
   @apply inline-flex min-h-11 min-w-11 cursor-pointer items-end justify-center rounded-lg pb-0.5;

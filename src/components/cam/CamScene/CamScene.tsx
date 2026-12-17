@@ -1,4 +1,6 @@
+import { useFrameIndex } from "@/hooks/useFrameIndex";
 import { CAM_SCENE, CAM_SLOT } from "@/lib/constants";
+import { STILL_SEQUENCE } from "@/lib/frames";
 import type { Art, Cam } from "@/lib/types";
 import "./CamScene.css";
 
@@ -19,15 +21,16 @@ type CamSceneProps = {
 };
 
 export function CamScene({ cam, art, onArtError }: CamSceneProps) {
-  const foreground = art?.url ?? cam.sprite;
+  // Custom art is a single still image; the cam's own character plays its frame sequence.
+  const frames = art ? [art.url] : cam.frames;
+  const frameIndex = useFrameIndex(art ? STILL_SEQUENCE : cam.sequence);
   return (
     <div className="cam-scene" role="img" aria-label={art?.name ?? cam.description}>
       <img className="cam-scene__background" src={cam.background} alt="" draggable={false} />
       <img
-        key={foreground}
         className="cam-scene__art"
         style={SLOT_STYLE}
-        src={foreground}
+        src={frames[frameIndex]}
         alt=""
         draggable={false}
         onError={art ? onArtError : undefined}

@@ -1,0 +1,21 @@
+@reference "../../../styles/tailwind.css";
+
+.cam-art-menu {
+  @apply relative flex;
+}
+
+.cam-art-menu__list {
+  @apply absolute right-0 bottom-full z-10 mb-1 flex min-w-40 flex-col gap-1 rounded-lg border border-[var(--line)] bg-[var(--paper)] p-1 shadow-[0_2px_0_var(--line)];
+}
+
+.cam-art-menu__dots {
+  @apply inline-flex items-center gap-[3px];
+}
+
+.cam-art-menu__dots > span {
+  @apply size-1 rounded-full bg-current;
+}
+
+.cam-art-menu__item {
+  @apply min-h-9 cursor-pointer rounded-md px-2 text-left text-sm font-bold whitespace-nowrap hover:bg-[var(--soft)];
+}

@@ -23,6 +23,7 @@ export function CamViewer({ gallery, theme }: CamViewerProps) {
   return (
     <div className="cam-viewer">
       <CamScene
+        key={cam.id}
         cam={cam}
         art={selected && !artFailed ? selected : undefined}
         onArtError={() => selected && setFailedUrl(selected.url)}
