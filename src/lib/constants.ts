@@ -1,8 +1,8 @@
 import type { Phase, Preferences, Theme, TimingKey } from "./types";
 
-export const STORAGE_KEY = "study-buddy-preferences";
-export const DOCUMENT_TITLE = "Study Buddy — A cozy Pomodoro timer";
-export const BRAND = { name: "study buddy", suffix: ".love" };
+export const STORAGE_KEY = "cozypomo-preferences";
+export const DOCUMENT_TITLE = "CozyPomo — A cozy Pomodoro timer";
+export const BRAND = { name: "cozypomo", suffix: ".love" };
 
 export const DEFAULT_PREFERENCES: Preferences = {
   focus: 25,
@@ -60,7 +60,7 @@ export const NOTICES = {
     "Separate window opened. To keep it on top in Ubuntu, try Alt+Space → Always on Top in that window.",
 } as const;
 
-export const CUSTOM_ART_NAME = "Pasted study buddy art";
+export const CUSTOM_ART_NAME = "Pasted art";
 
 export const PAGE_DECORATIONS = [
   { icon: "star", size: 44, className: "top-[22%] left-[12%] -rotate-12 text-[#a87ac1]" },

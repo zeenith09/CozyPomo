@@ -1,11 +1,11 @@
-# StudyBuddy 𐔌՞ ܸ. .՞𐦯⊹ ࣪ ˖ ໒꒱~
+# CozyPomo 𐔌՞ ܸ. .՞𐦯⊹ ࣪ ˖ ໒꒱~
 
 𓂃⋆.𐙚 A cozy Pomodoro timer with a pixel camera called "cam" (˶˃ ᵕ ˂˶) .ᐟ.ᐟ𖹭 Runs in the browser (`pnpm dev`) or as an always-on-top, transparent desktop window on Linux (`pnpm desktop`) ₊˚⊹ ɞ
 
 <table align="center">
   <tr>
     <td align="center" width="16%"><img src="public/cams/berry/blueberries.png" alt="Blueberries" height="120" /></td>
-    <td align="center" width="16%"><img src="public/cams/bunny/bunny0.png" alt="StudyBuddy bunny" height="120" /></td>
+    <td align="center" width="16%"><img src="public/cams/bunny/bunny0.png" alt="CozyPomo bunny" height="120" /></td>
     <td align="center" width="16%"><img src="public/cams/bow/bow1.png" alt="Bow" height="120" /></td>
     <td align="center" width="16%"><img src="public/cams/bunny/bunny6.png" alt="Bunny" height="120" /></td>
     <td align="center" width="16%"><img src="public/cams/chick/chick3.png" alt="Chick" height="120" /></td>
@@ -17,16 +17,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zeenith09/StudyBuddy/stargazers"><img src="https://img.shields.io/github/stars/zeenith09/StudyBuddy?style=for-the-badge&label=%E2%99%A1%20Star%20this%20repo!%20%E2%99%A1&color=ffb6d5&labelColor=ff8fbf" alt="Star this repo" /></a>
-  <a href="https://github.com/zeenith09/StudyBuddy/releases"><img src="https://img.shields.io/github/v/release/zeenith09/StudyBuddy?style=for-the-badge&label=%E2%99%A1%20release%20%E2%99%A1&color=ffd6e8&labelColor=ff8fbf" alt="Latest release" /></a>
+  <a href="https://github.com/zeenith09/CozyPomo/stargazers"><img src="https://img.shields.io/github/stars/zeenith09/CozyPomo?style=for-the-badge&label=%E2%99%A1%20Star%20this%20repo!%20%E2%99%A1&color=ffb6d5&labelColor=ff8fbf" alt="Star this repo" /></a>
+  <a href="https://github.com/zeenith09/CozyPomo/releases"><img src="https://img.shields.io/github/v/release/zeenith09/CozyPomo?style=for-the-badge&label=%E2%99%A1%20release%20%E2%99%A1&color=ffd6e8&labelColor=ff8fbf" alt="Latest release" /></a>
 </p>
 
 ## Download ꒰ ˶• ༝ •˶꒱ ✧
 
-Grab the latest build from the [Releases page](https://github.com/zeenith09/StudyBuddy/releases):
+Grab the latest build from the [Releases page](https://github.com/zeenith09/CozyPomo/releases):
 
-- **Study Buddy AppImage:** download, make it executable (right-click → Properties → Allow executing as a program), then double-click. No install needed.
-- **Study Buddy .deb:** `sudo apt install ./study-buddy_1.0.0_amd64.deb`
+- **CozyPomo AppImage:** download, make it executable (right-click → Properties → Allow executing as a program), then double-click. No install needed.
+- **CozyPomo .deb:** `sudo apt install ./cozypomo_1.0.0_amd64.deb`
   P/S: Some Linux version may need proper installation before the AppImage will run. For instance, Ubuntu 24.04 might need `sudo apt install libfuse2t64`.
 
 ## Getting started on Ubuntu / Linux ദ്ദി(˵ •̀ ᴗ - ˵ )✧ೀ
@@ -37,8 +37,8 @@ Grab the latest build from the [Releases page](https://github.com/zeenith09/Stud
    - pnpm: `npm install -g pnpm`, or follow [pnpm.io/installation](https://pnpm.io/installation).
 2. **Download the project:**
    ```bash
-   git clone https://github.com/zeenith09/StudyBuddy.git
-   cd StudyBuddy
+   git clone https://github.com/zeenith09/CozyPomo.git
+   cd CozyPomo
    ```
 3. **Install the dependencies:**
    ```bash
@@ -53,15 +53,15 @@ Grab the latest build from the [Releases page](https://github.com/zeenith09/Stud
    bash scripts/install-launcher.sh
    ```
 
-   This adds **Study Buddy** to your app menu and Desktop, then opens the app. Later, double-click the Desktop icon to open it again.
+   This adds **CozyPomo** to your app menu and Desktop, then opens the app. Later, double-click the Desktop icon to open it again.
 
    **If double-clicking shows the file's text instead of opening the app:** right-click the icon, choose **Allow Launching** (or **Run as a Program**), then double-click again. If that option is missing, open the file manager's preferences and set **Executable Text Files** to **Run them**.
 
-   **To pin it to the dock:** open the app once, right-click its icon in the dock, and choose **Pin to Dock** (or **Add to Favorites**). If an older gray settings-gear icon is already pinned, right-click it and choose **Unpin** first, then pin the running Study Buddy window.
+   **To pin it to the dock:** open the app once, right-click its icon in the dock, and choose **Pin to Dock** (or **Add to Favorites**). If an older gray settings-gear icon is already pinned, right-click it and choose **Unpin** first, then pin the running CozyPomo window.
 
 The launcher looks for nvm in `~/.nvm` and pnpm in `~/.local/share/pnpm`. If you installed them somewhere else, edit the `PATH` lines in `scripts/launch-desktop.sh`. Re-run the install script if you move the project folder.
 
-## Using StudyBuddy ꉂ(˵˃ ᗜ ˂˵)𖹭
+## Using CozyPomo ꉂ(˵˃ ᗜ ˂˵)𖹭
 
 - **Pomodoro timer:** focus for 25 minutes, take a 5-minute break, and repeat for 4 cycles. The last break is 10 minutes. Open **Settings** to change these times.
 - **Cam:** the camera on the screen. Use the **<** and **>** buttons to switch between cams.
@@ -70,23 +70,23 @@ The launcher looks for nvm in `~/.nvm` and pnpm in `~/.local/share/pnpm`. If you
 
 ## Saved art ✧
 
-Images you add in the desktop app are copied to `~/.config/study-buddy/custom-art/`, so they're still there after you restart. "Remove added art" in Settings deletes that folder's contents. In the browser (`pnpm dev`), added art is kept only until you reload the page.
+Images you add in the desktop app are copied to `~/.config/cozypomo/custom-art/`, so they're still there after you restart. "Remove added art" in Settings deletes that folder's contents. In the browser (`pnpm dev`), added art is kept only until you reload the page.
 
 ## Uninstall (sorry to see you go) ╥﹏╥
 
 1. Close the app, then remove the launcher icons:
    ```bash
-   rm ~/.local/share/applications/study-buddy.desktop
-   rm ~/Desktop/study-buddy.desktop
+   rm ~/.local/share/applications/cozypomo.desktop
+   rm ~/Desktop/cozypomo.desktop
    ```
    If your Desktop folder has a different name (for example, `~/Escritorio`), run `xdg-user-dir DESKTOP` to find it.
 2. If the app is pinned to the dock, right-click its icon and choose **Unpin** (or **Remove from Favorites**).
 3. Optional: delete your saved art and settings:
    ```bash
-   rm -rf ~/.config/study-buddy
-   rm -f ~/.cache/study-buddy-launch.log
+   rm -rf ~/.config/cozypomo
+   rm -f ~/.cache/cozypomo-launch.log
    ```
-   This permanently deletes any art you added.
+   This permanently deletes any art you added. If you used the old Study Buddy version, also delete `~/.config/study-buddy`.
 4. Optional: delete the project folder itself, for example `rm -rf ~/Desktop/Projects/StudyBuddy`.
 
 ## For developers ୨•୧⋆｡˚

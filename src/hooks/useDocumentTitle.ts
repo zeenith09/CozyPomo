@@ -6,6 +6,6 @@ import type { Timer } from "@/lib/types";
 /** Shows the countdown in the tab / window title while the timer runs. */
 export function useDocumentTitle({ left, end }: Timer) {
   useEffect(() => {
-    document.title = end ? `${formatShortClock(left)} · Study Buddy` : DOCUMENT_TITLE;
+    document.title = end ? `${formatShortClock(left)} · CozyPomo` : DOCUMENT_TITLE;
   }, [left, end]);
 }

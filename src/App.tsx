@@ -1,5 +1,5 @@
 import { DesktopShell } from "@/components/layout/DesktopShell/DesktopShell";
-import { StudyBuddyCard } from "@/components/layout/StudyBuddyCard/StudyBuddyCard";
+import { CozyPomoCard } from "@/components/layout/CozyPomoCard/CozyPomoCard";
 import { WebPage } from "@/components/layout/WebPage/WebPage";
 import { useCamGallery } from "@/hooks/useCamGallery";
 import { useDesktopShell } from "@/hooks/useDesktopShell";
@@ -29,8 +29,7 @@ export default function App() {
   if (desktop.isDesktop) {
     return (
       <DesktopShell style={style} zoom={desktop.zoom}>
-        <StudyBuddyCard
-          prefs={prefs}
+        <CozyPomoCard          prefs={prefs}
           controller={controller}
           gallery={gallery}
           onSave={save}
@@ -44,7 +43,7 @@ export default function App() {
     <WebPage
       style={style}
       card={
-        <StudyBuddyCard prefs={prefs} controller={controller} gallery={gallery} onSave={save} />
+        <CozyPomoCard prefs={prefs} controller={controller} gallery={gallery} onSave={save} />
       }
       floating={floatingWindow.floating}
       floatingBusy={floatingWindow.opening}

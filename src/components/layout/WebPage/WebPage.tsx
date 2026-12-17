@@ -31,7 +31,7 @@ export function WebPage({
           <span className="page__logo">
             <Icon name="star" size={18} />
           </span>
-          <span className="page__name">Study Buddy</span>
+          <span className="page__name">CozyPomo</span>
         </div>
         <Button
           id={FLOAT_BUTTON_ID}

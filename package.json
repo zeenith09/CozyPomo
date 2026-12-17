@@ -1,7 +1,10 @@
 {
-  "name": "study-buddy",
+  "name": "cozypomo",
   "private": true,
   "version": "1.0.0",
+  "description": "A cozy Pomodoro timer with a pixel cam.",
+  "author": "zeenith09",
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -29,13 +32,15 @@
     "typescript": "^5.7.0",
     "vite": "^8.1.7"
   },
-  "description": "A cozy Pomodoro timer with a pixel cam.",
-  "author": "zeenith09",
-  "license": "MIT",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "electron"
+    ]
+  },
   "build": {
-    "appId": "com.zeenith09.studybuddy",
-    "productName": "Study Buddy",
-    "executableName": "study-buddy",
+    "appId": "com.zeenith09.cozypomo",
+    "productName": "CozyPomo",
+    "executableName": "cozypomo",
     "directories": {
       "output": "release"
     },

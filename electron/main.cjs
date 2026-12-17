@@ -1,11 +1,28 @@
 const { app, BrowserWindow, ipcMain } = require("electron");
 const path = require("node:path");
 const fs = require("node:fs/promises");
+const fsSync = require("node:fs");
 const crypto = require("node:crypto");
 const { pathToFileURL } = require("node:url");
 
-// Sets the user-data folder name (~/.config/study-buddy) instead of the package name.
-app.setName("study-buddy");
+// Sets the user-data folder name (~/.config/cozypomo) instead of the package name.
+app.setName("cozypomo");
+
+// One-time copy of the old `study-buddy` folder (settings, localStorage, custom art).
+// Chromium may create the new folder before this runs, so a marker file records that the copy happened.
+function migrateLegacyData() {
+  const oldDir = path.join(app.getPath("appData"), "study-buddy");
+  const newDir = app.getPath("userData");
+  const marker = path.join(newDir, ".migrated-from-study-buddy");
+  if (fsSync.existsSync(marker) || !fsSync.existsSync(oldDir)) return;
+  fsSync.cpSync(oldDir, newDir, {
+    recursive: true,
+    force: true,
+    filter: (src) => !path.basename(src).startsWith("Singleton"),
+  });
+  fsSync.writeFileSync(marker, "");
+}
+migrateLegacyData();
 
 // Software rendering: transparent windows need a GL context, and this avoids GPU failures on some Ubuntu setups.
 app.commandLine.appendSwitch("use-gl", "angle");
@@ -54,7 +71,7 @@ app.whenReady().then(() => {
   const win = new BrowserWindow({
     width: Math.round(BASE_W * scale),
     height: Math.round(BASE_H * scale),
-    title: "Study Buddy",
+    title: "CozyPomo",
     icon: path.join(__dirname, "../dist-desktop/cams/bunny/bunny0.png"),
     autoHideMenuBar: true,
     frame: false,

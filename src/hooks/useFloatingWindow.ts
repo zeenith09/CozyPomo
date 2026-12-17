@@ -10,7 +10,7 @@ type PipWindow = Window & {
 /** Copies the app's stylesheets into the pop-out so it looks identical. */
 function prepareWindow(companion: Window) {
   const doc = companion.document;
-  doc.title = "Study Buddy";
+  doc.title = "CozyPomo";
   doc.documentElement.lang = "en";
   const viewport = doc.createElement("meta");
   viewport.name = "viewport";

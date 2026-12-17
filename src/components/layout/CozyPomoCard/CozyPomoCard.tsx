@@ -12,9 +12,9 @@ import type { TimerController } from "@/hooks/useTimer";
 import { cx } from "@/lib/cx";
 import { PHASES } from "@/lib/constants";
 import type { DesktopApi, Preferences } from "@/lib/types";
-import "./StudyBuddyCard.css";
+import "./CozyPomoCard.css";
 
-export type StudyBuddyCardProps = {
+export type CozyPomoCardProps = {
   prefs: Preferences;
   controller: TimerController;
   gallery: CamGallery;
@@ -23,13 +23,13 @@ export type StudyBuddyCardProps = {
   desktop?: DesktopApi;
 };
 
-export function StudyBuddyCard({
+export function CozyPomoCard({
   prefs,
   controller,
   gallery,
   onSave,
   desktop,
-}: StudyBuddyCardProps) {
+}: CozyPomoCardProps) {
   const [settingsOpen, setSettingsOpen] = useState(false);
   const root = useRef<HTMLElement>(null);
   usePasteImages(root, gallery.addFiles);
@@ -38,7 +38,7 @@ export function StudyBuddyCard({
   return (
     <section
       ref={root}
-      aria-label="Study buddy Pomodoro timer"
+      aria-label="CozyPomo Pomodoro timer"
       className={cx("card", desktop && "card--draggable")}
     >
       <CardHeader desktop={desktop} />

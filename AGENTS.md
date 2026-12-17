@@ -1,4 +1,4 @@
-# Study Buddy
+# CozyPomo
 
 React + Vite + Tailwind CSS v4 Pomodoro timer, shipped as an always-on-top Electron window on Linux (Ubuntu). It also runs in the browser with `pnpm dev`.
 
