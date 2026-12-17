@@ -1,21 +1,57 @@
 @reference "../../../styles/tailwind.css";
 
 .settings {
-  @apply fixed inset-0 m-auto max-h-[calc(100%-24px)] w-[min(420px,calc(100%-24px))] overflow-auto rounded-2xl border-2 border-[var(--line)] bg-[var(--paper)] p-0 text-[var(--ink)] shadow-[5px_6px_0_var(--shadow)] backdrop:bg-[#251338]/40;
+	@apply fixed inset-0 m-auto flex max-h-[calc(100%-24px)] w-[min(420px,calc(100%-24px))] flex-col overflow-hidden rounded-2xl border-2 border-[var(--line)] bg-[var(--paper)] p-0 text-[var(--ink)] shadow-[5px_6px_0_var(--shadow)] backdrop:bg-[#251338]/40;
+}
+
+.settings > form {
+	@apply flex min-h-0 flex-1 flex-col;
 }
 
 .settings__header {
-  @apply flex items-center justify-between border-b border-[var(--line)] bg-[var(--bar)] px-5 py-2;
+	@apply flex shrink-0 items-center justify-between border-b border-[var(--line)] bg-[var(--bar)] px-5 py-2;
+
+	/* Dragging the header moves the Electron window; the close button opts out via base.css. */
+	-webkit-app-region: drag;
 }
 
 .settings__title {
-  @apply font-display text-[22px];
+	@apply font-display text-[22px];
 }
 
+/* Only the fields below the header scroll; the scrollbar is the sole visible control. */
 .settings__body {
-  @apply space-y-5 p-5;
+	@apply min-h-0 flex-1 space-y-5 overflow-hidden p-5;
+
+	/* Inset the scrollbar from the header and the dialog's right edge. */
+	margin: 8px 6px 8px 0;
+}
+
+/* Scrolling is enabled only while the Saved art section is shown. */
+.settings__body--scrollable {
+	@apply overflow-y-auto;
+}
+
+/* Keep these webkit rules: setting scrollbar-width/scrollbar-color would make Chromium ignore them. */
+.settings__body::-webkit-scrollbar {
+	width: 10px;
+}
+
+.settings__body::-webkit-scrollbar-button {
+	display: none;
+	height: 0;
+}
+
+.settings__body::-webkit-scrollbar-track {
+	background: var(--page);
+}
+
+.settings__body::-webkit-scrollbar-thumb {
+	background: var(--dots);
+	border: 3px solid var(--page);
+	border-radius: 999px;
 }
 
 .settings__save {
-  @apply w-full;
+	@apply w-full;
 }
