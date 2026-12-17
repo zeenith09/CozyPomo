@@ -1,0 +1,5 @@
+@reference "../../../styles/tailwind.css";
+
+.settings__legend {
+  @apply mb-2 text-base font-extrabold;
+}

@@ -1,0 +1,21 @@
+@reference "../../../styles/tailwind.css";
+
+.settings {
+  @apply fixed inset-0 m-auto max-h-[calc(100%-24px)] w-[min(420px,calc(100%-24px))] overflow-auto rounded-2xl border-2 border-[var(--line)] bg-[var(--paper)] p-0 text-[var(--ink)] shadow-[5px_6px_0_var(--shadow)] backdrop:bg-[#251338]/40;
+}
+
+.settings__header {
+  @apply flex items-center justify-between border-b border-[var(--line)] bg-[var(--bar)] px-5 py-2;
+}
+
+.settings__title {
+  @apply font-display text-[22px];
+}
+
+.settings__body {
+  @apply space-y-5 p-5;
+}
+
+.settings__save {
+  @apply w-full;
+}

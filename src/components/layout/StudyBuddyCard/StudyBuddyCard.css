@@ -1,0 +1,13 @@
+@reference "../../../styles/tailwind.css";
+
+.card {
+  @apply relative w-full overflow-hidden rounded-[17px] border-2 border-[var(--line)] bg-[var(--paper)] shadow-[5px_6px_0_var(--shadow)];
+}
+
+.card--draggable {
+  -webkit-app-region: drag;
+}
+
+.card__body {
+  @apply px-3.5 pt-3.5 sm:px-5 sm:pt-4;
+}

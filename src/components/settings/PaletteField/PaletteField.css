@@ -1,0 +1,17 @@
+@reference "../../../styles/tailwind.css";
+
+.settings__grid {
+  @apply grid gap-2;
+}
+
+.settings__grid--palette {
+  @apply grid-cols-2 sm:grid-cols-4;
+}
+
+.settings__swatch-button {
+  @apply gap-1 px-1 capitalize;
+}
+
+.settings__swatch {
+  @apply size-3.5 rounded-full border border-[#704b89];
+}

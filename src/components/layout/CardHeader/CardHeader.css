@@ -1,0 +1,29 @@
+@reference "../../../styles/tailwind.css";
+
+.card__header {
+  @apply flex min-h-[47px] items-center justify-between gap-2 border-b-2 border-[var(--line)] bg-[var(--bar)] px-4;
+}
+
+.card__brand {
+  @apply flex items-center gap-2.5;
+}
+
+.card__logo {
+  @apply grid size-[25px] place-items-center rounded-[5px] border border-[#704b89] bg-[var(--accent)] text-[#533367];
+}
+
+.card__title {
+  @apply font-display text-xl font-medium tracking-wide;
+}
+
+.card__title-suffix {
+  @apply text-[var(--muted)];
+}
+
+.card__dots {
+  @apply flex items-center gap-1.5;
+}
+
+.card__dot {
+  @apply size-2.5 rounded-[3px] border border-[#704b89];
+}

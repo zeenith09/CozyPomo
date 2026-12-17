@@ -1,0 +1,9 @@
+@reference "../../../styles/tailwind.css";
+
+.settings__grid {
+  @apply grid gap-2;
+}
+
+.settings__grid--appearance {
+  @apply grid-cols-2;
+}

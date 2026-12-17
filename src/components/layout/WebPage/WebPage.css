@@ -1,0 +1,49 @@
+@reference "../../../styles/tailwind.css";
+
+.page {
+  @apply min-h-screen overflow-x-clip bg-[var(--page)] bg-[radial-gradient(var(--dots)_1px,transparent_1px)] bg-[size:19px_19px] text-[var(--ink)];
+}
+
+.page__header {
+  @apply mx-auto flex min-h-[76px] max-w-[1440px] items-center justify-between gap-2 px-4 sm:px-9;
+}
+
+.page__brand {
+  @apply flex items-center gap-2.5;
+}
+
+.page__logo {
+  @apply grid size-9 shrink-0 place-items-center rounded-[9px] border border-[#704b89] bg-[var(--accent)] text-[#57326b] shadow-[2px_2px_0_var(--shadow)];
+}
+
+.page__name {
+  @apply font-display text-lg leading-tight sm:text-[21px];
+}
+
+.page__float {
+  @apply shadow-[2px_2px_0_var(--shadow)] disabled:cursor-wait;
+}
+
+.page__main {
+  @apply relative mx-auto flex max-w-[980px] flex-col items-center px-4 pt-2 pb-6 sm:pt-4;
+}
+
+.page__decoration {
+  @apply pointer-events-none absolute hidden md:block;
+}
+
+.page__notice {
+  @apply mb-3 w-full max-w-[476px] rounded-xl border border-[var(--edge)] bg-[var(--paper)] px-4 py-2 text-sm font-semibold;
+}
+
+.page__card {
+  @apply w-full max-w-[476px];
+}
+
+.page__tagline {
+  @apply mt-5 flex items-center gap-2 text-center font-pixel text-base tracking-wide text-[var(--muted)];
+}
+
+.page__floating {
+  @apply min-h-screen bg-[var(--page)] p-2.5 pb-4 text-[var(--ink)];
+}

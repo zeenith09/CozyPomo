@@ -1,0 +1,13 @@
+@reference "../../../styles/tailwind.css";
+
+.cam-scene {
+  @apply absolute inset-0;
+}
+
+.cam-scene__background {
+  @apply size-full object-cover;
+}
+
+.cam-scene__art {
+  @apply absolute object-contain;
+}

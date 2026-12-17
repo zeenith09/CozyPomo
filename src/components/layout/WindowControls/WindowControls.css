@@ -1,0 +1,9 @@
+@reference "../../../styles/tailwind.css";
+
+.window-controls {
+  @apply ml-1.5 flex gap-1;
+}
+
+.window-controls__button {
+  @apply grid size-5 cursor-pointer place-items-center rounded-[4px] border border-[#704b89] bg-[var(--paper)] text-xs leading-none font-bold hover:bg-[var(--soft)];
+}

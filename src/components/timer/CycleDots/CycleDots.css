@@ -1,0 +1,17 @@
+@reference "../../../styles/tailwind.css";
+
+.cycle-dots {
+  @apply flex items-center gap-1.5;
+}
+
+.cycle-dots__dot {
+  @apply size-2.5 rounded-[3px] border border-[var(--line)] bg-[var(--soft)];
+}
+
+.cycle-dots__dot--done {
+  background: var(--line);
+}
+
+.cycle-dots__dot--current {
+  background: var(--accent);
+}

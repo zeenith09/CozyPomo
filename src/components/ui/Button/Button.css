@@ -1,0 +1,26 @@
+@reference "../../../styles/tailwind.css";
+
+/* Zero specificity so any component class can adjust size or shadow regardless of CSS load order. */
+:where(.btn) {
+  @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-lg border border-[var(--line)] bg-[var(--paper)] px-3 text-sm font-bold transition hover:bg-[var(--soft)] active:translate-y-px;
+}
+
+.btn--solid,
+.btn--solid:hover {
+  background: var(--accent);
+  color: #40234f;
+}
+
+.btn--solid:hover {
+  filter: brightness(1.05);
+}
+
+.btn--icon {
+  width: 2.75rem;
+  padding: 0;
+}
+
+.btn--choice[aria-pressed="true"] {
+  background: var(--bar);
+  box-shadow: 0 0 0 2px var(--line);
+}

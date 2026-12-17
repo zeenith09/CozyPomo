@@ -1,0 +1,30 @@
+@reference "../../../styles/tailwind.css";
+
+.cam-controls {
+  @apply absolute right-2 bottom-2 left-2 flex items-center justify-between gap-1;
+}
+
+.cam-controls__group {
+  @apply flex;
+}
+
+/* A 44px tap target wrapping a shorter visible face. */
+.cam-button {
+  @apply inline-flex min-h-11 min-w-11 cursor-pointer items-end justify-center rounded-lg pb-0.5;
+}
+
+.cam-button__face {
+  @apply inline-flex h-8 items-center justify-center gap-1.5 rounded-md border border-[var(--line)] bg-[var(--paper)] px-2 text-sm font-bold shadow-[0_2px_0_var(--line)] transition;
+}
+
+.cam-button:hover .cam-button__face {
+  background: var(--soft);
+}
+
+.cam-button:active .cam-button__face {
+  transform: translateY(1px);
+}
+
+.cam-button__face--square {
+  @apply w-8 px-0;
+}

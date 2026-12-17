@@ -1,0 +1,17 @@
+@reference "../../../styles/tailwind.css";
+
+.timer-display {
+  @apply pt-3.5 text-center;
+}
+
+.timer-display__phase {
+  @apply flex items-center justify-center gap-2 font-pixel text-base tracking-[.12em] text-[var(--muted)] uppercase;
+}
+
+.timer-display__clock {
+  @apply font-display text-[clamp(3.6rem,13vw,5.25rem)] leading-[.99] font-medium tracking-[.01em] tabular-nums;
+}
+
+.timer-display__cycle {
+  @apply mt-3 flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-sm font-bold text-[var(--muted)];
+}

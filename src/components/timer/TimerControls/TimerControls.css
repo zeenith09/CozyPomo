@@ -1,0 +1,13 @@
+@reference "../../../styles/tailwind.css";
+
+.timer-controls {
+  @apply mt-4 mb-4 flex items-center justify-center gap-2.5;
+}
+
+.timer-controls__side {
+  @apply shadow-[0_2px_0_var(--edge)];
+}
+
+.timer-controls__main {
+  @apply min-h-12 w-[min(182px,55%)] shadow-[0_3px_0_var(--line)];
+}

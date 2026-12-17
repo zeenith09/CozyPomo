@@ -1,0 +1,13 @@
+@reference "../../../styles/tailwind.css";
+
+.mode-tabs {
+  @apply mt-3.5 grid grid-cols-3 gap-1 rounded-[10px] border border-[var(--edge)] bg-[var(--soft)] p-1;
+}
+
+.mode-tabs__tab {
+  @apply min-h-11 cursor-pointer rounded-[7px] border border-transparent px-0.5 text-sm font-extrabold text-[var(--muted)] hover:bg-[var(--bar)];
+}
+
+.mode-tabs__tab[aria-pressed="true"] {
+  @apply border-[var(--line)] bg-[var(--accent)] text-[#40234f] shadow-[0_2px_0_var(--shadow)];
+}
