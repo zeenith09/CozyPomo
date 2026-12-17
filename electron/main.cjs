@@ -55,6 +55,7 @@ app.whenReady().then(() => {
     width: Math.round(BASE_W * scale),
     height: Math.round(BASE_H * scale),
     title: "Study Buddy",
+    icon: path.join(__dirname, "../dist-desktop/cams/bunny/bunny0.png"),
     autoHideMenuBar: true,
     frame: false,
     transparent: true,

@@ -20,7 +20,7 @@ React + Vite + Tailwind CSS v4 Pomodoro timer, shipped as an always-on-top Elect
 - `src/styles/` - Tailwind entry (`tailwind.css`), global base styles, and the root stylesheet
 - `electron/main.cjs` - Electron main process: window, scaling, and custom-art IPC
 - `electron/preload.cjs` - exposes `window.desktop` to the renderer
-- `public/cams/<id>/` - one folder per cam with `background.svg` and `sprite.svg`
+- `public/cams/<id>/` - one folder per cam with `background.svg` and its animation frames (listed in `src/lib/cams.ts`)
 - `scripts/` - desktop launcher scripts
 - `vite.config.ts` - React, Tailwind v4 plugin, and the `@` alias for `src`
 

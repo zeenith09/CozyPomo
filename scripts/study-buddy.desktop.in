@@ -3,7 +3,7 @@ Type=Application
 Name=Study Buddy
 Comment=Always-on-top pomodoro study companion
 Exec=/bin/bash "__APP_DIR__/scripts/launch-desktop.sh"
-Icon=__APP_DIR__/public/cams/bunny/sprite.svg
+Icon=__APP_DIR__/public/cams/bunny/bunny0.png
 Terminal=false
 Categories=Education;Utility;
 # Electron's window class is the package name, so the dock uses this to match the running window to this icon (and the pinned one).

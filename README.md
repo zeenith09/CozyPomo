@@ -73,8 +73,8 @@ The preload script exposes `window.desktop` to the renderer. The renderer never 
 - `src/components/` – UI, grouped by area (`ui`, `cam`, `timer`, `settings`, `layout`); every component has its own folder (e.g. `settings/SettingsDialog/SettingsDialog.tsx` + `SettingsDialog.css`), and the CSS only styles that component, so style bugs are easy to trace
 - `src/styles/` – Tailwind entry and global base styles
 - `electron/` – desktop shell (always-on-top, transparent, frameless)
-- `public/cams/<id>/` – one folder per cam with `background.svg` and `sprite.svg`
+- `public/cams/<id>/` – one folder per cam with `background.svg` and its animation frames (listed in `frames`)
 
 ## Swapping in your own art
 
-Replace `background.svg` / `sprite.svg` inside a cam's folder (any image format works; if the file name changes, update it in `src/lib/cams.ts`). To add a cam, create a new folder and add a `defineCam({...})` entry in `src/lib/cams.ts`. Where the character sits in the scene is `CAM_SLOT` in `src/lib/constants.ts`.
+Replace `background.svg` inside a cam's folder and its frame images (any image format works; if a file name changes, update it in `src/lib/cams.ts`). For animation, list the frames in `frames`, then set `order` (frame indices in play order, looping) and optionally `holdMs` (per-frame hold time in ms, keyed by frame index). Every cam sets `frameIntervalMs`, the hold time for frames not in `holdMs`, so each cam can have its own speed. The chick cam uses `order: [0, 1, 0, 1, 0, 1, 0, 1, 2, 0, 1]` and `holdMs: { 2: 1000 }`, so frame 3 appears now and then and stays for a full second. The character floats gently up and down. The app icon (launcher, window, and browser tab) is `public/cams/bunny/bunny0.png`. To add a cam, create a new folder and add a `defineCam({...})` entry in `src/lib/cams.ts`. Where the character sits in the scene is `CAM_SLOT` in `src/lib/constants.ts`.
