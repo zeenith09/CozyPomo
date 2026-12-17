@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "format": "oxfmt",
     "build:desktop": "vite build",
-    "desktop": "vite build && electron . --no-sandbox"
+    "desktop": "vite build && electron . --no-sandbox",
+    "dist": "vite build && electron-builder --linux AppImage deb"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -22,10 +23,39 @@
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^6.0.0",
     "electron": "^45.8.1",
+    "electron-builder": "^26.18.0",
     "oxfmt": "^0.76.0",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
     "vite": "^8.1.7"
+  },
+  "description": "A cozy Pomodoro timer with a pixel cam.",
+  "author": "zeenith09",
+  "license": "MIT",
+  "build": {
+    "appId": "com.zeenith09.studybuddy",
+    "productName": "Study Buddy",
+    "executableName": "study-buddy",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "electron/**/*",
+      "dist-desktop/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Education",
+      "maintainer": "zeenith09 <zeenith09@users.noreply.github.com>",
+      "icon": "dist-desktop/cams/bunny/bunny0.png",
+      "executableArgs": [
+        "--no-sandbox"
+      ]
+    }
   },
   "main": "electron/main.cjs",
   "pnpm": {
