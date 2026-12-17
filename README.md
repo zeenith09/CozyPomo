@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/zeenith09/CozyPomo/stargazers"><img src="https://img.shields.io/github/stars/zeenith09/CozyPomo?style=for-the-badge&label=%E2%99%A1%20Star%20this%20repo!%20%E2%99%A1&color=ffb6d5&labelColor=ff8fbf" alt="Star this repo" /></a>
+  <a href="https://github.com/zeenith09/CozyPomo/"><img src="https://img.shields.io/github/stars/zeenith09/CozyPomo?style=for-the-badge&label=%E2%99%A1%20Star%20this%20repo!%20%E2%99%A1&color=ffb6d5&labelColor=ff8fbf" alt="Star this repo" /></a>
   <a href="https://github.com/zeenith09/CozyPomo/releases"><img src="https://img.shields.io/github/v/release/zeenith09/CozyPomo?style=for-the-badge&label=%E2%99%A1%20release%20%E2%99%A1&color=ffd6e8&labelColor=ff8fbf" alt="Latest release" /></a>
 </p>
 
