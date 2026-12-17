@@ -16,13 +16,19 @@ export type Timer = {
 
 export type Art = { id: string; url: string; name: string };
 
+/** One animation step: which frame to show and how many milliseconds to hold it. */
+export type FrameStep = { frame: number; ms: number };
+
 export type Cam = {
   id: string;
   label: string;
   description: string;
   theme: Theme;
   background: string;
-  sprite: string;
+  /** Animation frames; a single frame stays still. */
+  frames: string[];
+  /** Indices into `frames` with how long each one stays, in play order; the sequence loops. */
+  sequence: FrameStep[];
 };
 
 /** Saved-art bridge exposed by electron/preload.cjs. */
