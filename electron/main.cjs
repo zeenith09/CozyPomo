@@ -24,10 +24,12 @@ function migrateLegacyData() {
 }
 migrateLegacyData();
 
-// Software rendering: transparent windows need a GL context, and this avoids GPU failures on some Ubuntu setups.
-app.commandLine.appendSwitch("use-gl", "angle");
-app.commandLine.appendSwitch("use-angle", "swiftshader");
-app.commandLine.appendSwitch("enable-unsafe-swiftshader");
+// Software rendering avoids GPU failures on some Ubuntu setups. On Windows, forcing SwiftShader leaves the transparent window blank, so it stays Linux-only.
+if (process.platform === "linux") {
+  app.commandLine.appendSwitch("use-gl", "angle");
+  app.commandLine.appendSwitch("use-angle", "swiftshader");
+  app.commandLine.appendSwitch("enable-unsafe-swiftshader");
+}
 
 const BASE_W = 430;
 const BASE_H = 680;

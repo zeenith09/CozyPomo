@@ -13,7 +13,8 @@
     "format": "oxfmt",
     "build:desktop": "vite build",
     "desktop": "vite build && electron . --no-sandbox",
-    "dist": "vite build && electron-builder --linux AppImage deb"
+    "dist": "vite build && electron-builder --linux AppImage deb",
+    "dist:win": "vite build && electron-builder --win portable"
   },
   "dependencies": {
     "react": "^19.0.0",
@@ -31,11 +32,6 @@
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
     "vite": "^8.1.7"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "electron"
-    ]
   },
   "build": {
     "appId": "com.zeenith09.cozypomo",
@@ -60,6 +56,12 @@
       "executableArgs": [
         "--no-sandbox"
       ]
+    },
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "build/icon.png"
     }
   },
   "main": "electron/main.cjs",
