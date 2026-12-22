@@ -29,7 +29,7 @@ export function WebPage({
       <header className="page__header">
         <div className="page__brand">
           <span className="page__logo">
-            <Icon name="star" size={18} />
+            <Icon name="heart" size={18} />
           </span>
           <span className="page__name">CozyPomo</span>
         </div>

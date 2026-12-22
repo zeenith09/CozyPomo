@@ -19,7 +19,7 @@ export type IconName =
 export const ICON_PATHS: Record<IconName, ReactNode> = {
   star: (
     <path
-      d="M12 2v4h2v4h4v2h4v2h-4v2h-4v4h-2v2h-2v-4H8v-4H4v-2H2v-2h4V8h4V4h2Z"
+      d="M12 2C12.6 8.4 15.6 11.4 22 12 15.6 12.6 12.6 15.6 12 22 11.4 15.6 8.4 12.6 2 12 8.4 11.4 11.4 8.4 12 2Z"
       fill="currentColor"
       stroke="none"
     />

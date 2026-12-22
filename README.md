@@ -70,7 +70,7 @@ The launcher looks for nvm in `~/.nvm` and pnpm in `~/.local/share/pnpm`. If you
 
 ## Saved art ✧
 
-Images you add in the desktop app are copied to `~/.config/cozypomo/custom-art/`, so they're still there after you restart. "Remove added art" in Settings deletes that folder's contents. In the browser (`pnpm dev`), added art is kept only until you reload the page.
+Images you add in the desktop app are copied to `~/.config/cozypomo/custom-art/`, so they're still there after you restart. "Remove all added art" in Settings deletes that folder's contents. In the browser (`pnpm dev`), added art is kept only until you reload the page.
 
 ## Uninstall (sorry to see you go) ╥﹏╥
 

@@ -28,6 +28,9 @@ migrateLegacyData();
 app.commandLine.appendSwitch("use-gl", "angle");
 app.commandLine.appendSwitch("use-angle", "swiftshader");
 app.commandLine.appendSwitch("enable-unsafe-swiftshader");
+// The zygote fork server makes the network and GPU helper processes crash at random on startup (Chromium "GPU process isn't usable").
+// Launching them directly avoids this; --no-sandbox is already required here.
+app.commandLine.appendSwitch("no-zygote");
 
 const BASE_W = 430;
 const BASE_H = 680;
